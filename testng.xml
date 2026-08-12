@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+<!--      <class name="com.spicepay.stepdefinitions.LoginSteps"/>-->
+<!--        <class name="com.spicepay.stepdefinitions.SideBarSteps"/>-->
+           <class name="com.spicepay.stepdefinitions.AddMoneySteps"/>
+<!--        <class name="com.spicepay.stepdefinitions.BottomBarSteps"/>-->
+<!--        <class name="com.spicepay.stepdefinitions.DashboardSteps"/>-->
+<!--        <class name="com.spicepay.stepdefinitions.NewDashboardRevampSteps"/>-->
+<!--        <class name="com.spicepay.stepdefinitions.PassbookSteps"/>-->
+<!--        <class name="com.spicepay.stepdefinitions.Send"/>-->
+<!--        <class name="com.spicepay.stepdefinitions.WithdrawMoneySteps"/>-->
+
+
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

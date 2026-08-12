@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="SpicePay Suite">
+
+    <test name="Feature Execution in Priority Order">
+        <classes>
+            <!-- Base Test MUST be first -->
+            <class name="com.spicepay.tests.BaseTest"/>
+            <class name="com.spicepay.tests.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
+

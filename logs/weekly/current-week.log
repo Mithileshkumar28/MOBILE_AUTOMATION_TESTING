@@ -1,0 +1,32 @@
+[2025-12-01 22:45:20] [main] INFO  com.spicepay.driver.MobileUtils - Verify Launch appplication
+[2025-12-01 22:46:02] [main] INFO  com.spicepay.driver.MobileUtils - Verify Launch appplication
+[2025-12-01 22:59:19] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 22:59:19] [main] INFO  com.spicepay.tests.TestRunner - 🔵 Test Suite Execution Started
+[2025-12-01 22:59:19] [main] INFO  com.spicepay.tests.TestRunner - Initializing Mobile Driver & Launching Application...
+[2025-12-01 22:59:19] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 22:59:34] [main] INFO  com.spicepay.tests.TestRunner - 📱 Application launched successfully.
+[2025-12-01 23:00:06] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 23:00:06] [main] INFO  com.spicepay.tests.TestRunner - 🔴 Test Suite Execution Completed
+[2025-12-01 23:00:06] [main] INFO  com.spicepay.tests.TestRunner - Closing Mobile Driver & Cleaning up...
+[2025-12-01 23:00:06] [main] INFO  com.spicepay.tests.TestRunner - 📴 Driver closed successfully.
+[2025-12-01 23:00:06] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 23:01:24] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 23:01:24] [main] INFO  com.spicepay.tests.TestRunner - 🔵 Test Suite Execution Started
+[2025-12-01 23:01:24] [main] INFO  com.spicepay.tests.TestRunner - Initializing Mobile Driver & Launching Application...
+[2025-12-01 23:01:24] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 23:01:38] [main] INFO  com.spicepay.tests.TestRunner - 📱 Application launched successfully.
+[2025-12-01 23:01:58] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 23:01:58] [main] INFO  com.spicepay.tests.TestRunner - 🔴 Test Suite Execution Completed
+[2025-12-01 23:01:58] [main] INFO  com.spicepay.tests.TestRunner - Closing Mobile Driver & Cleaning up...
+[2025-12-01 23:01:59] [main] INFO  com.spicepay.tests.TestRunner - 📴 Driver closed successfully.
+[2025-12-01 23:01:59] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 23:08:28] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 23:08:28] [main] INFO  com.spicepay.tests.TestRunner - 🔵 Test Suite Execution Started
+[2025-12-01 23:08:28] [main] INFO  com.spicepay.tests.TestRunner - Initializing Mobile Driver & Launching Application...
+[2025-12-01 23:08:28] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 23:08:29] [main] INFO  com.spicepay.tests.TestRunner - 📱 Application launched successfully.
+[2025-12-01 23:08:49] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
+[2025-12-01 23:08:49] [main] INFO  com.spicepay.tests.TestRunner - 🔴 Test Suite Execution Completed
+[2025-12-01 23:08:49] [main] INFO  com.spicepay.tests.TestRunner - Closing Mobile Driver & Cleaning up...
+[2025-12-01 23:08:49] [main] INFO  com.spicepay.tests.TestRunner - 📴 Driver closed successfully.
+[2025-12-01 23:08:49] [main] INFO  com.spicepay.tests.TestRunner - ==============================================
